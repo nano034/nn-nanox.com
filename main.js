@@ -72,6 +72,7 @@ const SCRIPT_DATA = {
   1: {
     label: 'UNIVERSAL',
     cards: [
+      { label: 'VEXR Hub (byかかまと)', code: 'loadstring(game:HttpGet("https://kakam10.neocities.org/VEXR.Universal.txt"))()' },
       { label: 'Infinite Yield', code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()' },
       { label: 'Ghost Hub 🔑', code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/tienkhanh11/spicy/refs/heads/main/GhostHub.lua"))()' },
       { label: 'Fly Gui V3', code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))()' },
